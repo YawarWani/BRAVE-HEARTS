@@ -388,7 +388,7 @@ export default function Home() {
                   <i className="fas fa-map-marker-alt"></i>
                   <div>
                     <h4>Location</h4>
-                    <p>Boulevard Road, Opp. Ghat No. 7, Dal Lake, Srinagar, J&K - 190001</p>
+                    <p>5R5V+CHW, Batapora A, Batapora, Srinagar, Jammu and Kashmir 190006</p>
                   </div>
                 </div>
                 <div className="info-item glass-effect">
@@ -402,7 +402,7 @@ export default function Home() {
                   <i className="fas fa-phone-alt"></i>
                   <div>
                     <h4>Call Us</h4>
-                    <p>+91 70064 67747</p>
+                    <p>+91 9596041720</p>
                   </div>
                 </div>
               </div>
@@ -420,7 +420,7 @@ export default function Home() {
               </div>
 
               <div style={{ textAlign: 'center', marginTop: '40px' }}>
-                <a href="https://wa.me/917006467747" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '15px 40px', fontSize: '1.1rem' }}>
+                <a href="https://wa.me/919596041720" target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{ padding: '15px 40px', fontSize: '1.1rem' }}>
                   <i className="fab fa-whatsapp"></i> Chat on WhatsApp
                 </a>
               </div>
